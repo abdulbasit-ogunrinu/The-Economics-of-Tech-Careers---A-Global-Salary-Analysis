@@ -1,0 +1,17 @@
+role_group,n,median,ci_low,ci_high,p25,p75,mean,reliability
+Project manager,1,130000.0,130000.0,130000.0,130000.0,130000.0,130000.0,Very small - not interpreted
+"Solutions engineer, implementation engineer, or forward-deployed engineer",1,87600.0,87600.0,87600.0,87600.0,87600.0,87600.0,Very small - not interpreted
+Founder or entrepreneur,3,45000.0,3515.0,50000.0,24257.5,47500.0,32838.33,Very small - not interpreted
+"Architect, software or solutions",3,20000.0,9887.0,23802.0,14943.5,21901.0,17896.33,Very small - not interpreted
+Engineering Manager,1,10985.0,10985.0,10985.0,10985.0,10985.0,10985.0,Very small - not interpreted
+AI/ML Engineer,1,7324.0,7324.0,7324.0,7324.0,7324.0,7324.0,Very small - not interpreted
+Educator or instructor,1,7324.0,7324.0,7324.0,7324.0,7324.0,7324.0,Very small - not interpreted
+Data Analyst,1,5126.0,5126.0,5126.0,5126.0,5126.0,5126.0,Very small - not interpreted
+Software Engineer,1,4394.0,4394.0,4394.0,4394.0,4394.0,4394.0,Very small - not interpreted
+Financial analyst or engineer,1,3662.0,3662.0,3662.0,3662.0,3662.0,3662.0,Very small - not interpreted
+Developer advocate or developer relations professional,1,3515.0,3515.0,3515.0,3515.0,3515.0,3515.0,Very small - not interpreted
+"Developer, mobile",6,3295.5,1933.0,60000.0,2218.75,23378.75,21742.83,Very small - not interpreted
+Back-end Developer,8,3039.5,2197.0,26365.0,2471.5,10018.75,9993.5,Very small - not interpreted
+Data Scientist,1,2783.0,2783.0,2783.0,2783.0,2783.0,2783.0,Very small - not interpreted
+Full-stack Developer,21,2563.0,1758.0,2929.0,1465.0,4394.0,20988.81,Low precision
+Front-end Developer,3,2051.0,1465.0,2197.0,1758.0,2124.0,1904.33,Very small - not interpreted

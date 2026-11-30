@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.9
+requests>=2.32
+
+# Optional: playwright plus a Chromium browser are required to regenerate
+# outputs/dashboard.png via scripts/build_dashboard.py. The committed PNG is
+# already generated, so this is not needed to use the dashboard.

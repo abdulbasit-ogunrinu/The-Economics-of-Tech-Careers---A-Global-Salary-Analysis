@@ -1,0 +1,5 @@
+scope,n_remote,median_remote,remote_ci_low,remote_ci_high,n_onsite,median_onsite,onsite_ci_low,onsite_ci_high,median_difference,diff_ci_low,diff_ci_high,diff_pct,reliability
+Global,4381,97422.0,95308.0,100000.0,1621,59748.0,56864.0,62138.0,37674.0,34530.52,42415.0,63.1,Good
+Nigeria,34,3954.5,2781.59,18675.0,4,5493.0,1465.0,23802.0,-1538.5,-18954.0,7337.22,-28.0,Very small - not interpreted
+United States,1406,170000.0,165000.0,175000.0,429,120000.0,110000.0,130000.0,50000.0,40000.0,60000.0,41.7,Good
+Other countries,2941,73621.0,70914.0,75190.0,1188,45491.0,42602.39,47766.0,28130.0,24820.0,31375.0,61.8,Good

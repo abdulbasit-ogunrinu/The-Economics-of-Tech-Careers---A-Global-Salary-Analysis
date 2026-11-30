@@ -1,0 +1,16 @@
+work_arrangement,experience_band,n,median,ci_low,ci_high,reliability
+Fully remote,0-2 years,121,24395.0,20459.23,35000.0,Good
+Hybrid,0-2 years,286,42774.0,36623.0,48278.0,Good
+On-site,0-2 years,279,31389.0,25434.38,37530.0,Good
+Fully remote,11-15 years,953,100000.0,96669.0,106000.0,Good
+Hybrid,11-15 years,906,90982.0,86440.5,95923.0,Good
+On-site,11-15 years,219,76513.0,65000.0,86448.0,Good
+Fully remote,16+ years,2044,120000.0,115000.0,124506.57,Good
+Hybrid,16+ years,1744,101000.0,97623.0,102807.0,Good
+On-site,16+ years,442,90000.0,83125.0,96833.0,Good
+Fully remote,3-5 years,362,44416.0,39805.0,48493.0,Good
+Hybrid,3-5 years,625,56749.0,53185.0,57189.0,Good
+On-site,3-5 years,319,45491.0,38213.0,50000.0,Good
+Fully remote,6-10 years,888,77986.0,73656.0,83788.42,Good
+Hybrid,6-10 years,1028,76218.0,73923.0,79610.0,Good
+On-site,6-10 years,348,60162.0,54995.0,64826.74,Good

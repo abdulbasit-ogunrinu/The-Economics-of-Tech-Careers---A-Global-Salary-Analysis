@@ -1,0 +1,49 @@
+role_group,experience_band,n,median,ci_low,ci_high,reliability
+AI/ML Engineer,0-2 years,19,45961.0,29408.0,71623.0,Low precision
+AI/ML Engineer,11-15 years,27,113728.0,90982.0,141827.0,Low precision
+AI/ML Engineer,16+ years,60,138060.5,113728.0,180000.0,Moderate
+AI/ML Engineer,3-5 years,39,45952.0,30293.0,63104.0,Moderate
+AI/ML Engineer,6-10 years,53,95390.0,85296.0,108173.0,Moderate
+Back-end Developer,0-2 years,111,30000.0,22177.0,43217.0,Good
+Back-end Developer,11-15 years,407,97838.0,90982.0,103764.0,Good
+Back-end Developer,16+ years,730,104948.5,101482.93,112000.0,Good
+Back-end Developer,3-5 years,237,44592.0,40000.0,49957.0,Good
+Back-end Developer,6-10 years,446,78219.5,72210.39,81884.0,Good
+Data Analyst,0-2 years,10,33622.0,18400.0,55000.0,Low precision
+Data Analyst,11-15 years,14,79929.0,59416.5,98000.0,Low precision
+Data Analyst,16+ years,43,94394.0,76068.0,110625.0,Moderate
+Data Analyst,3-5 years,25,30707.0,13169.0,48053.7,Low precision
+Data Analyst,6-10 years,25,71819.0,51178.0,90982.0,Low precision
+Data Engineer,0-2 years,8,54370.5,20040.0,73923.0,Very small - not interpreted
+Data Engineer,11-15 years,38,95365.0,71965.0,113728.0,Moderate
+Data Engineer,16+ years,96,102500.0,85872.0,123712.02,Moderate
+Data Engineer,3-5 years,35,80000.0,68237.0,92026.0,Moderate
+Data Engineer,6-10 years,56,90982.0,74900.5,102517.14,Moderate
+Data Scientist,0-2 years,18,45636.0,12934.5,67333.0,Low precision
+Data Scientist,11-15 years,31,123381.0,100000.0,145000.0,Moderate
+Data Scientist,16+ years,40,95339.0,74461.5,121864.0,Moderate
+Data Scientist,3-5 years,22,63859.5,49904.0,96669.0,Low precision
+Data Scientist,6-10 years,43,96669.0,66499.0,121861.0,Moderate
+DevOps Engineer,0-2 years,16,22788.5,13402.0,46999.0,Low precision
+DevOps Engineer,11-15 years,48,95247.5,83590.0,114379.9,Moderate
+DevOps Engineer,16+ years,117,94315.0,85296.0,105068.0,Good
+DevOps Engineer,3-5 years,49,60475.0,45491.0,78714.0,Moderate
+DevOps Engineer,6-10 years,79,79610.0,68237.0,98943.0,Moderate
+Engineering Manager,11-15 years,104,130901.5,112591.0,155620.0,Good
+Engineering Manager,16+ years,219,143000.0,132997.0,152961.65,Good
+Engineering Manager,6-10 years,53,99279.0,85296.0,122358.0,Moderate
+Front-end Developer,0-2 years,28,12055.0,5400.0,27609.0,Low precision
+Front-end Developer,11-15 years,104,96977.0,85296.0,102355.0,Good
+Front-end Developer,16+ years,108,101804.5,80000.0,112037.02,Good
+Front-end Developer,3-5 years,75,39600.0,20891.0,50040.0,Moderate
+Front-end Developer,6-10 years,125,65962.0,56864.0,70219.0,Good
+Full-stack Developer,0-2 years,251,35780.0,29248.0,39899.0,Good
+Full-stack Developer,11-15 years,762,90000.0,85322.5,94063.0,Good
+Full-stack Developer,16+ years,1309,101000.0,97724.3,105000.0,Good
+Full-stack Developer,3-5 years,532,49784.5,45491.0,53897.14,Good
+Full-stack Developer,6-10 years,905,70511.0,68237.0,73923.0,Good
+Software Engineer,0-2 years,7,45491.0,7312.0,61684.0,Very small - not interpreted
+Software Engineer,11-15 years,20,120538.0,92120.0,135737.0,Low precision
+Software Engineer,16+ years,46,131000.0,98470.19,166247.0,Moderate
+Software Engineer,3-5 years,15,59849.0,34320.0,85000.0,Low precision
+Software Engineer,6-10 years,18,123500.0,79041.0,184455.5,Low precision

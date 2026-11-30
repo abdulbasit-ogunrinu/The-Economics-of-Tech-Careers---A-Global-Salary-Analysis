@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tmp
+*.part
+data/raw/*.zip
+
+# The 122 MB survey payload is recreated by scripts/download_data.py and
+# exceeds GitHub's 100 MiB per-file limit, so it must not be committed.
+data/raw/survey_results_public_2026.csv
+
+# Local working brief; not part of the published report.
+brief.md

@@ -1,0 +1,32 @@
+language,n,median,ci_low,ci_high,p25,p75,mean,reliability
+Rust,7,26365.0,2197.0,50000.0,2636.5,43309.0,29617.29,Very small - not interpreted
+Solidity,2,26098.5,2197.0,50000.0,14147.75,38049.25,26098.5,Very small - not interpreted
+R,1,7324.0,7324.0,7324.0,7324.0,7324.0,7324.0,Very small - not interpreted
+Fortran,2,5676.0,1465.0,9887.0,3570.5,7781.5,5676.0,Very small - not interpreted
+COBOL,2,4394.5,1465.0,7324.0,2929.75,5859.25,4394.5,Very small - not interpreted
+Python,18,3515.0,2452.58,23802.0,2306.75,25724.25,17843.56,Low precision
+C++,3,3515.0,3076.0,23802.0,3295.5,13658.5,10131.0,Very small - not interpreted
+SQL,19,3515.0,2563.0,20000.0,2380.0,21901.0,15879.32,Low precision
+Ada,1,3369.0,3369.0,3369.0,3369.0,3369.0,3369.0,Very small - not interpreted
+Kotlin,6,3295.5,2065.0,6701.0,2416.75,3515.0,4020.5,Very small - not interpreted
+C#,4,3112.5,2636.0,26365.0,2691.5,9227.5,8806.5,Very small - not interpreted
+C,3,3076.0,1465.0,3515.0,2270.5,3295.5,2685.33,Very small - not interpreted
+Bash/Shell (all shells),9,2710.0,1933.0,26365.0,2197.0,23802.0,13443.89,Very small - not interpreted
+JavaScript,22,2673.0,2051.0,8619.22,1962.5,10710.5,12119.23,Low precision
+Dart,6,2636.5,1831.0,3515.0,2288.5,3313.75,2660.83,Very small - not interpreted
+TypeScript,19,2636.0,2051.0,9887.0,1992.0,14943.5,13123.84,Low precision
+HTML/CSS,19,2563.0,1933.0,20000.0,1845.5,21901.0,15064.47,Low precision
+PHP,7,2563.0,1933.0,20000.0,2065.0,14943.5,11863.57,Very small - not interpreted
+Java,10,2453.5,1803.5,6481.5,1962.5,3405.25,7839.0,Low precision
+Go,6,2453.5,1481.0,68800.0,1716.25,38177.5,24244.83,Very small - not interpreted
+Assembly,2,2417.0,1465.0,3369.0,1941.0,2893.0,2417.0,Very small - not interpreted
+PowerShell,6,2321.5,1510.5,18126.0,1650.25,8092.75,7319.33,Very small - not interpreted
+Groovy,1,2197.0,2197.0,2197.0,2197.0,2197.0,2197.0,Very small - not interpreted
+Visual Basic (.Net),1,2197.0,2197.0,2197.0,2197.0,2197.0,2197.0,Very small - not interpreted
+Swift,3,2197.0,1933.0,9887.0,2065.0,6042.0,4672.33,Very small - not interpreted
+MicroPython,1,2197.0,2197.0,2197.0,2197.0,2197.0,2197.0,Very small - not interpreted
+"Other, please specify",1,2051.0,2051.0,2051.0,2051.0,2051.0,2051.0,Very small - not interpreted
+Lua,1,1933.0,1933.0,1933.0,1933.0,1933.0,1933.0,Very small - not interpreted
+MATLAB,2,1831.0,1465.0,2197.0,1648.0,2014.0,1831.0,Very small - not interpreted
+Ruby,1,1758.0,1758.0,1758.0,1758.0,1758.0,1758.0,Very small - not interpreted
+VBA,2,1435.5,1406.0,1465.0,1420.75,1450.25,1435.5,Very small - not interpreted

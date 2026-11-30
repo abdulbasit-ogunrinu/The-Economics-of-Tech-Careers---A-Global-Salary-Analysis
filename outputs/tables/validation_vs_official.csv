@@ -1,0 +1,23 @@
+role,official_n,official_median_usd,our_n,our_median_usd,median_abs_diff_usd,median_pct_diff
+Engineering manager,378,133263,381,134000.0,737.0,0.55
+"Senior executive (C-suite, VP, etc.)",176,131498,182,133998.5,2500.5,1.9
+Cloud infrastructure engineer,129,110000,130,110158.0,158.0,0.14
+"Architect, software or solutions",1023,102355,1030,102355.0,0.0,0.0
+"Solutions engineer, implementation engineer, or forward-deployed engineer",144,101710,145,101065.0,-645.0,-0.63
+Software engineer,105,101218,106,102716.0,1498.0,1.48
+AI/ML engineer,194,95337,198,95337.0,0.0,0.0
+Founder or entrepreneur,111,94012,117,90982.0,-3030.0,-3.22
+Data scientist,155,90982,155,90982.0,0.0,0.0
+Data engineer,233,90000,235,90982.0,982.0,1.09
+"Developer, back-end",1922,85296,1933,85296.0,0.0,0.0
+"Developer, embedded applications or devices",412,85296,412,85296.0,0.0,0.0
+DevOps engineer or professional,307,85096,309,85296.0,200.0,0.24
+"Developer, mobile",346,84277,349,83890.0,-387.0,-0.46
+"Developer, desktop or enterprise applications",559,80000,562,80000.0,0.0,0.0
+"Developer, full-stack",3761,79610,3777,79610.0,0.0,0.0
+"Developer, game or graphics",108,77002,108,77002.5,0.5,0.0
+"Developer, front-end",441,70320,441,70320.0,0.0,0.0
+Data or business analyst,119,67161,119,67161.0,0.0,0.0
+Academic researcher,253,61413,256,61958.0,545.0,0.89
+System administrator,122,55230,123,54600.0,-630.0,-1.14
+Other,106,51000,107,52000.0,1000.0,1.96

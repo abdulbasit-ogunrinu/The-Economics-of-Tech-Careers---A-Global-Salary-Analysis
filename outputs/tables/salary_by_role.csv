@@ -1,0 +1,41 @@
+role,is_focus_role,n,median,ci_low,ci_high,p25,p75,mean,reliability
+Engineering manager,True,381,134000.0,125101.0,146240.0,90982.0,196052.0,150348.13,Good
+"Senior executive (C-suite, VP, etc.)",False,182,133998.5,114222.0,154284.41,79610.0,234885.25,185799.21,Good
+Developer advocate or developer relations professional,False,21,128124.0,86448.0,175000.0,53295.0,199496.0,155755.95,Low precision
+Marketing/Sales professional,False,8,120276.5,39067.0,163704.0,61250.0,160340.25,129451.25,Very small - not interpreted
+Site reliability engineer,False,80,119032.5,96100.5,144832.0,67731.5,196250.0,142963.79,Moderate
+Cloud infrastructure engineer,False,130,110158.0,96669.0,116864.0,63041.25,164000.0,127262.32,Good
+Product manager,False,75,106371.0,90982.0,136474.0,69943.0,181594.0,136557.79,Moderate
+Platform engineer,False,20,103185.5,74776.0,153237.0,72660.5,171062.5,137651.9,Low precision
+Software engineer,True,106,102716.0,92060.0,125724.0,60000.0,169954.5,135352.75,Good
+"Architect, software or solutions",False,1030,102355.0,96669.0,105000.0,67788.25,150000.0,118089.55,Good
+"Solutions engineer, implementation engineer, or forward-deployed engineer",False,145,101065.0,80000.0,113462.0,56000.0,146591.0,108670.73,Good
+Cybersecurity or InfoSec professional,False,97,98099.0,81000.0,117038.0,55721.0,165000.0,118212.51,Moderate
+Project manager,False,74,97367.0,79147.44,113728.0,51147.25,140000.0,113955.12,Moderate
+Applied scientist,False,93,96669.0,80000.0,113728.0,58596.0,140222.0,111970.74,Moderate
+AI/ML engineer,True,198,95337.0,85150.5,108190.21,48758.25,160000.0,120664.62,Good
+Hardware engineer,False,65,92000.0,69700.0,113728.0,52315.0,140000.0,113501.42,Moderate
+Founder or entrepreneur,False,117,90982.0,70914.0,102355.0,50000.0,146591.0,119382.0,Good
+Data scientist,True,155,90982.0,77904.0,102355.0,53794.5,139400.0,99001.64,Good
+Data engineer,True,235,90982.0,82458.0,99754.3,57756.0,148747.5,108659.38,Good
+"Developer, AI apps or physical AI",False,85,90398.0,79379.23,111520.0,47766.0,136474.0,105424.76,Moderate
+"Developer, embedded applications or devices",False,412,85296.0,79817.5,90982.0,56864.0,126250.0,101817.67,Good
+DevOps engineer or professional,True,309,85296.0,79610.0,90982.0,48986.0,122826.0,96309.96,Good
+"Developer, back-end",True,1933,85296.0,81884.0,88708.0,50400.0,132997.0,104226.7,Good
+"Developer, mobile",False,349,83890.0,76336.0,90989.5,50000.0,135000.0,104260.46,Good
+"Developer, desktop or enterprise applications",False,562,80000.0,74973.0,86474.0,49967.75,120000.0,93883.51,Good
+"Developer, full-stack",True,3777,79610.0,77102.38,80332.8,46360.0,120000.0,91608.27,Good
+Database administrator or engineer,False,42,78714.0,66499.0,101113.25,53117.75,134242.75,94585.64,Moderate
+"Developer, game or graphics",False,108,77002.5,63775.0,86448.0,46070.0,115921.5,105739.86,Good
+Financial analyst or engineer,False,11,73923.0,13169.0,246045.0,18036.0,225378.0,131855.64,Low precision
+"Developer, front-end",True,441,70320.0,65962.0,77296.0,39899.0,113589.0,84298.77,Good
+Data or business analyst,True,119,67161.0,56864.0,76068.0,35127.5,97500.0,75066.7,Good
+Technical writer or documentation professional,False,10,66519.5,21021.76,135244.5,28821.0,85980.75,87255.7,Low precision
+Educator or instructor,False,75,62730.0,46629.0,78054.87,26524.5,95256.5,67569.51,Moderate
+Support engineer or analyst,False,55,62550.0,56278.0,85000.0,42648.0,90491.0,78821.8,Moderate
+Academic researcher,False,256,61958.0,56829.0,68237.0,40000.0,90000.0,73751.44,Good
+"Developer, QA or test",False,89,61141.0,52944.0,69578.0,39857.0,94000.0,68960.52,Moderate
+Not reported,False,3,55516.0,32867.0,137500.0,44191.5,96508.0,75294.33,Very small - not interpreted
+"UX, research, or UI design professional",False,39,55000.0,40000.0,78005.0,26339.5,102355.0,85930.77,Moderate
+System administrator,False,123,54600.0,47766.0,62096.0,33362.5,85648.0,62764.33,Good
+Other,False,107,52000.0,39805.0,60276.0,21615.0,93017.0,73981.25,Good

@@ -1,0 +1,32 @@
+{
+  "survey_year": 2026,
+  "raw_respondents": 30903,
+  "analysis_n": 12117,
+  "nigeria_n": 54,
+  "global_median": 85118.0,
+  "global_ci": [
+    83788.0,
+    85296.0
+  ],
+  "nigeria_median": 3442.0,
+  "nigeria_ci": [
+    2599.5,
+    4848.0
+  ],
+  "nigeria_pct_of_global": 4.0,
+  "nigeria_ppp_median": 26798.27,
+  "median_role_top": {
+    "role": "Engineering manager",
+    "median": 134000.0,
+    "n": 381
+  },
+  "median_language_top": {
+    "language": "Go",
+    "median": 97806.0,
+    "n": 1437
+  },
+  "best_experience_band": "16+ years",
+  "remote_median": 97422.0,
+  "hybrid_median": 83640.0,
+  "onsite_median": 59748.0
+}

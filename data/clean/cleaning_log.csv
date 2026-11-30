@@ -1,0 +1,8 @@
+step,rule,n_removed,n_remaining
+00_raw_all_respondents,All valid survey responses,0,30903
+01_answered_compensation,ConvertedCompYearly is present,17396,13507
+02_positive_compensation,ConvertedCompYearly > 0,0,13507
+03_plausible_compensation,"1,000 <= USD <= 1,000,000",532,12975
+04_employed_or_self_employed,Employed or independent contractor/freelancer,808,12167
+05_no_student_or_retired_role,Role is not Student or Retired,50,12117
+06_country_and_currency_present,Country and Currency are both reported,0,12117
